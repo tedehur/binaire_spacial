@@ -1,6 +1,6 @@
 # 🌐 Le Monde Binaire Spatial (Livre Blanc v1.0)
 
-**Auteur :** [Ton Nom / Ton Pseudo]
+**Auteur :** [franck mass / tedehur]
 **Date :** Novembre 2026
 **Licence :** MIT (Libre pour l'éducation et l'humanitaire) / Licence commerciale requise pour l'intégration industrielle.
 

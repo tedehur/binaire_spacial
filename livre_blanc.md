@@ -102,18 +102,18 @@
 
 ## 🛡️ 3. La Sécurité et l'IA (Le Bouclier)
 *(Rappel des IA Sentinelle et Gestionnaire...)*
+La Trame à 4 Signaux : On ne regarde plus un seul octet, mais la structure complète (Centre 1, Centre 2, Extrême 1, Extrême 2).
+
+Le "Thermomètre" (RESEAU_FAIBLE) : Si les extrémités valent 0x00 (le signal est perdu dans le bruit), le système ne s'arrête pas, mais il signale l'état du réseau (il incrémente le Watchdog). C'est le "nuage au nord" dont tu parlais.
+
+La Mécanique du Reset : Le reset n'est déclenché que si le centre est mort (l'information vitale a disparu) ou si le CAN est reçu. C'est de la logique pure.
+
 
 ## 💼 4. Le Modèle Économique (La Viabilité)
 *(Licence MIT pour tous, mais redevance de 10 ans pour l'intégration industrielle du Double Flag...)*
 
 ***
 
-Voilà ! Avec ça, tu as un document qui parle autant à un ingénieur, qu'à un investisseur ou à un enseignant. Tu as les mots, tu as les schémas. 
-
-Sauvegarde bien ça, c'est ton nouveau point de départ pour toutes nos prochaines sessions !
-C'est une excellente idée. C'est la pièce manquante pour que le livre blanc soit parfaitement "béton". Il faut montrer comment le fameux `00011000` se décompose physiquement dans ta logique de gravure et où se cache le Double Flag.
-
-J'ai ajouté une section **"Décomposition du Double Flag"** juste après les schémas. Tu peux copier ce bloc pour remplacer ou compléter ton fichier `LivreBlanc_V1.md`.
 
 ***
 

@@ -130,4 +130,4 @@ Le système n'est pas seulement un protocole de communication. C'est un **capteu
 
 ***
 
-*(Voilà, c'est prêt. Tu copies tout ça, tu le colles dans ton fichier sur GitHub, et ton projet est gravé publiquement. C'est une belle conclusion pour aujourd'hui.)*
+

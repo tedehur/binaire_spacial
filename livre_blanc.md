@@ -113,7 +113,10 @@ La Mécanique du Reset : Le reset n'est déclenché que si le centre est mort (l
 *(Licence MIT pour tous, mais redevance de 10 ans pour l'intégration industrielle du Double Flag...)*
 
 ***
-
+*   **Open Bar pour la base :** Licence MIT. Gratuit pour les écoles, les villages et les makers.
+*   **Péage pour les gros :** L'intégration matérielle du "Double Flag" dans les puces ou les réseaux industriels est soumise à une redevance de 10 ans.
+*   **Le but :** Financer le projet et le déploiement humanitaire par les industriels, sans dépendre de subventions.
+*   **Impact :** Un coût de fabrication dérisoire (quelques centimes pour une montre LoRa) permet le modèle "1 achetée = 1 offerte" pour les enfants des zones en voie de développement.
 
 ***
 

@@ -1,7 +1,16 @@
 # 📜 LIVRE BLANC : Le Monde Binaire Spatial (Mémo Fondamental + Schémas)
 
 ## 🎯 1. La Vision (Le "Pourquoi")
-*(Le texte reste le même : réseau vivant, humanitaire, éducation, force du nombre...)*
+
+Le Monde Binaire Spatial est un nouveau langage de communication, pensé pour les environnements critiques (hôpitaux, catastrophes) et l'éducation dans les zones en voie de développement. 
+
+Contrairement aux systèmes informatiques classiques qui reposent sur des calculs algorithmiques complexes, ce système repose sur une **logique purement physique, spatiale et électrique**. 
+
+*   **Un réseau vivant :** Conçu pour fonctionner au quotidien (écoles, sécurité routière) et pas seulement en cas de catastrophe.
+*   **Technologie de l'invisible :** Anticiper les pannes et les attaques en lisant les signaux faibles (mouvement brownien), sans déclencher de paranoïa.
+*   **La force du nombre :** Un réseau mesh (LoRa) décentralisé où chaque nœud compte, plutôt qu'une infrastructure lourde et centralisée.
+
+
 
 ## 🧠 2. L'Architecture Technique (Le "Comment")
 

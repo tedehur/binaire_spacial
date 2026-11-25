@@ -21,7 +21,7 @@ Nous avons rompu avec la notion de "bit" comme simple caractère. Notre unité d
 Pour s'assurer qu'un message est bien authentique et non une simple interférence, le système utilise un mécanisme de **Double Confirmation** (le Double Flag).
 
 *   **Comment ça marche ?** Le même message est envoyé deux fois (sur deux fréquences différentes) et légèrement décalé dans le temps.
-*   **La Validation Physique (Le Filtre) :** Le récepteur est équipé d'un **Masque Négatif** fixe et gravé. Ce masque ne valide pas le message en calculant une formule ; il ne valide la forme. Le signal complet doit *s'emboîter* parfaitement sur le masque pour que le circuit se ferme. Si un seul bit est décalé, la forme ne correspond pas, et le message est instantanément rejeté.
+*   **La Validation Physique (Le Filtre) :** Le récepteur est équipé d'un **Masque Négatif** fixe et gravé. Ce masque ne valide pas le message en calculant une formule ; il ne valide que la forme. Le signal complet doit *s'emboîter* parfaitement sur le masque pour que le circuit se ferme. Si un seul bit est décalé, la forme ne correspond pas, et le message est instantanément rejeté.
 *   **Résultat :** Notre sécurité n'est pas algorithmique, elle est **géométrique**. C'est un filtre anti-brouillage de niveau physique.
 
 ## 🔒 Partie 2 : La Sécurité et le Maintien du Système

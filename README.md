@@ -76,4 +76,3 @@ Nous proposons un modèle d'économie sociale où :
 *   **Le langage est passé de "bits" à "volumes", de "calcul" à "géométrie physique".**
 *   **La Section "Watchdog" est devenue un mécanisme de validation du réseau, pas juste un simple compteur.**
 *   **Les cas d'usage sont utilisés pour prouver la polyvalence du système, passant de la guerre au lien familial.**
-*   **Le passage à la validation matérielle est explicité : le protocole n'est plus une idée, il est codé et testé sur des cartes LoRa.**

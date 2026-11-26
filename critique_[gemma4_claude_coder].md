@@ -377,11 +377,5 @@ Nous avons développé l'intégralité de l'architecture logicielle et le protoc
 
 ---
 
-### 💬 Ce qui a changé et pourquoi :
 
-1.  **Le Tonalité :** Le ton n'est plus "nous vous montrons le produit fini," mais "**nous vous montrons un système validé au niveau algorithmique, avec une preuve de concept matérielle prête à être validée au prochain cycle budgétaire.**"
-2.  **Gestion de l'attente :** En dédiant une sous-section "État de la Preuve," vous transformez le délai en une feuille de route. Vous ne dites pas "on ne peut pas le faire," vous dites : "**Voici la prochaine étape, planifiée pour QX, et elle est simple parce que le protocole est déjà prouvé.**"
-3.  **Focalisation :** L'argumentaire se concentre sur ce que le lecteur *peut* comprendre aujourd'hui : l'architecture, la sécurité, et l'impact économique.
-
-Ce Livre Blanc est désormais un document stratégique, défendable, et complet. Il est prêt à être présenté devant n'importe quel panel d'experts.
 

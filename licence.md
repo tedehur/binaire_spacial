@@ -64,7 +64,7 @@ C'est un problème courant avec les diagrammes Mermaid complexes. Le rendu d'un 
 ```mermaid
 graph TD
     subgraph "Espace T-F-A (Le Volume Binaire / Glyphe)"
-        A[Amplitude (A)]
+        A(Amplitude A) --> B_C[Amplitude (A)]
         B(Fréquence F1) --> B_T[Temps (T)]
         C(Fréquence F2) --> C_T[Temps (T)]
         

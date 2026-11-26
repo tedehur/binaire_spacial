@@ -1,3 +1,6 @@
+```mermaid
+  info
+```
 ## 📜 Le Schéma de Séquence Maître : Le Flux Global du Système
 
 Ce diagramme de séquence est la **preuve de maîtrise architecturale** du système. Il montre que la validation n'est pas un simple contrôle au démarrage, mais un filtre critique qui s'exécute en temps réel lors de chaque interaction.

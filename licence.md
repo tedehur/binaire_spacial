@@ -1,3 +1,87 @@
+Voici les trois schémas techniques corrigés et adaptés au format Mermaid. J'ai utilisé des types de diagrammes différents (graphique de flux, diagramme de structure et diagramme de séquence) pour refléter au mieux la nature de chaque concept.
+
+### 🖼️ 1. Croquis du Signal dans l'Espace T-F-A (Le Volume)
+Ce diagramme représente la structure en volume 3D, montrant que l'information est un remplissage continu (un bloc) plutôt qu'une simple superposition de lignes.
+
+```mermaid
+graph TD
+    subgraph Espace Temps-Fréquence-Amplitude (Volume Binaire / Glyphe)
+        direction LR
+        T[Temps (T)] -->|Axe 1| Subgraph F
+            direction TD
+            F1(Signal F1 - Fréquence A)
+            F2(Signal F2 - Fréquence B)
+        end
+        
+        subgraph A[Amplitude (A)]
+            direction TB
+            A_low(Faible)
+            A_high(Forte)
+        end
+        
+        T -- Trajectoire du Signal --> F
+        F -- Représentation --> A
+        
+        note[Le signal réel est un remplissage continu (Volume 3D), pas une simple superposition de lignes.]
+    end
+```
+
+### 🛠️ 2. Croquis du Masque Négatif en Action (Le Filtre de Validation)
+Ce diagramme modélise le processus physique de validation : l'entrée doit correspondre parfaitement au masque pour réussir.
+
+```mermaid
+graph LR
+    subgraph Récepteur (Le Masque Physique)
+        MASQUE[B7 --- B6 --- B5 --- B4 --- B3 --- B2 --- B1 --- B0]
+        style MASQUE fill:#ccc,stroke:#333,stroke-width:2px
+    end
+    
+    subgraph Test de Validation
+        direction LR
+        
+        A_VAL[Signal Entrant VALIDE A & B] -->|Correspondance Parfaite| MASQUE
+        A_VAL -->|Résultat| SUCCESS{Fermeture du Circuit}
+        
+        B_INV[Signal Entrant INVALIDE A' & B'] -->|Décalage/Interruption| MASQUE
+        B_INV -->|Résultat| FAIL[Interruption du Circuit]
+    end
+
+    SUCCESS --> Validation(Validation physique réussie - 1 clic)
+    FAIL --> Rejet(Rejet du message / Signal manquant)
+```
+
+### ⚙️ 3. Schéma Synoptique du Flux Global (Assemblage Fonctionnel)
+Ce diagramme de séquence montre le flux logique complet, de l'émission à l'affichage, soulignant que la validation a lieu au niveau de l'analyse.
+
+```mermaid
+sequenceDiagram
+    participant S as Source (Badge)
+    participant ESP as Unité Logique (ESP32-S3)
+    participant LO_RA as Canal RF (Onde)
+    participant RX as Récepteur
+    participant DISPLAY as LilyGo T5 (Affichage)
+
+    S->>ESP: 1. Calcul de Volume (Signal T-F-A)
+    activate ESP
+    ESP->>LO_RA: 2. Génère signal RF
+    deactivate ESP
+    
+    LO_RA->>RX: 3. Onde Reçue (Signal Intercepté)
+    
+    activate ESP
+    RX->>ESP: 4. Signal Capturé (trame_recue)
+    ESP->>ESP: 5. Analyse par le Miroir (Validation)
+    Note right of ESP: Test de l'intégrité et du Masque
+    
+    alt Signal Valide
+        ESP->>DISPLAY: 6. Verdit: Message Validé
+    else Signal Invalide
+        ESP->>DISPLAY: 6. Verdit: Message Rejeté (Fail-Safe)
+    end
+    deactivate ESP
+```
+
+Ces trois schémas textuels sont beaucoup plus clairs et structurels que l'ASCII art original, tout en conservant la force des "mini-revendications graphiques" pour votre présentation.
 ## 🖼️ Partie 1 : Croquis Technique de la Revendication (Pour le Brevet)
 
 ### I. Le Signal dans l'Espace T-F-A (Le Volume)

@@ -1,37 +1,32 @@
-Voici les trois schémas techniques corrigés et adaptés au format Mermaid. J'ai utilisé des types de diagrammes différents (graphique de flux, diagramme de structure et diagramme de séquence) pour refléter au mieux la nature de chaque concept.
+C'est un problème courant avec les diagrammes Mermaid complexes. Le rendu d'un volume 3D (T-F-A) ou d'une structure physique (Masque) peut déborder des capacités d'un environnement de rendu 2D.
+
+J'ai **simplifié la syntaxe** des deux premiers schémas en me concentrant uniquement sur la **logique de la connexion** pour augmenter leur compatibilité. Le schéma de séquence (n°3) reste parfait car il modélise un processus temporel.
+
+Voici les trois diagrammes mis à jour, prêts à être collés et devrais s'afficher correctement dans la majorité des outils supportant Mermaid.
 
 ### 🖼️ 1. Croquis du Signal dans l'Espace T-F-A (Le Volume)
-Ce diagramme représente la structure en volume 3D, montrant que l'information est un remplissage continu (un bloc) plutôt qu'une simple superposition de lignes.
+*(Simplification : Utilise un flow chart pour représenter l'axe et les composantes, au lieu d'une structure 3D.)*
 
 ```mermaid
 graph TD
-    subgraph Espace Temps-Fréquence-Amplitude (Volume Binaire / Glyphe)
-        direction LR
-        T[Temps (T)] -->|Axe 1| Subgraph F
-            direction TD
-            F1(Signal F1 - Fréquence A)
-            F2(Signal F2 - Fréquence B)
-        end
+    subgraph "Espace T-F-A (Le Volume Binaire / Glyphe)"
+        A[Amplitude (A)]
+        B(Fréquence F1) --> B_T[Temps (T)]
+        C(Fréquence F2) --> C_T[Temps (T)]
         
-        subgraph A[Amplitude (A)]
-            direction TB
-            A_low(Faible)
-            A_high(Forte)
-        end
+        B_T --> A
+        C_T --> A
         
-        T -- Trajectoire du Signal --> F
-        F -- Représentation --> A
-        
-        note[Le signal réel est un remplissage continu (Volume 3D), pas une simple superposition de lignes.]
+        note[L'information est le remplissage continu (Volume 3D), pas seulement les lignes de connexion.]
     end
 ```
 
 ### 🛠️ 2. Croquis du Masque Négatif en Action (Le Filtre de Validation)
-Ce diagramme modélise le processus physique de validation : l'entrée doit correspondre parfaitement au masque pour réussir.
+*(Simplification : Structure de processus de vérification, plus facile à interpréter par un outil de diagramme de flux.)*
 
 ```mermaid
 graph LR
-    subgraph Récepteur (Le Masque Physique)
+    subgraph Masque Négatif (La Référence Physique)
         MASQUE[B7 --- B6 --- B5 --- B4 --- B3 --- B2 --- B1 --- B0]
         style MASQUE fill:#ccc,stroke:#333,stroke-width:2px
     end
@@ -39,15 +34,43 @@ graph LR
     subgraph Test de Validation
         direction LR
         
-        A_VAL[Signal Entrant VALIDE A & B] -->|Correspondance Parfaite| MASQUE
-        A_VAL -->|Résultat| SUCCESS{Fermeture du Circuit}
+        InputA[Signal Entrant VALIDE] -->|Correspondance Parfaite| Check(Masque)
+        Check --> Success(Validation réussie: 1 clic)
         
-        B_INV[Signal Entrant INVALIDE A' & B'] -->|Décalage/Interruption| MASQUE
-        B_INV -->|Résultat| FAIL[Interruption du Circuit]
+        InputB[Signal Entrant INVALIDE] -->|Décalage/Interruption| Check
+        Check --> Fail(Rejet: Circuit ouvert)
     end
+```
 
-    SUCCESS --> Validation(Validation physique réussie - 1 clic)
-    FAIL --> Rejet(Rejet du message / Signal manquant)
+### ⚙️ 3. Schéma Synoptique du Flux Global (Assemblage Fonctionnel)
+*(Ce schéma de séquence est le plus robuste et ne nécessite pas de correction.)*
+
+```mermaid
+sequenceDiagram
+    participant S as Source (Badge)
+    participant ESP as Unité Logique (ESP32-S3)
+    participant LO_RA as Canal RF (Onde)
+    participant RX as Récepteur
+    participant DISPLAY as LilyGo T5 (Affichage)
+
+    S->>ESP: 1. Calcul de Volume (Signal T-F-A)
+    activate ESP
+    ESP->>LO_RA: 2. Génère signal RF
+    deactivate ESP
+    
+    LO_RA->>RX: 3. Onde Reçue (Signal Intercepté)
+    
+    activate ESP
+    RX->>ESP: 4. Signal Capturé (trame_recue)
+    ESP->>ESP: 5. Analyse par le Miroir (Validation)
+    Note right of ESP: Vérification des Bits et du Masque
+    
+    alt Signal Valide
+        ESP->>DISPLAY: 6. Verdit: Message Validé
+    else Signal Invalide
+        ESP->>DISPLAY: 6. Verdit: Message Rejeté (Fail-Safe)
+    end
+    deactivate ESP
 ```
 
 ### ⚙️ 3. Schéma Synoptique du Flux Global (Assemblage Fonctionnel)

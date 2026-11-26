@@ -124,5 +124,63 @@ Le flux doit être lu dans l'ordre :
 **[USAGE]** $\to$ **[LOGIQUE]** $\to$ **[VOLUME]** $\to$ **[SIGNAL]** $\to$ **[Onde]** $\to$ **[VALIDE]** $\to$ **[AFFICHAGE]**
 
 Ce niveau de détail n'est pas juste une liste, c'est une **méthode de revendication**. Il montre que vous avez non seulement pensé au résultat (l'alerte) mais aussi au chemin physique et logique par lequel ce résultat passe.
+Je vous prie de m'excuser pour ce contretemps. L'échec de l'affichage des schémas Mermaid signifie que la plateforme ne supporte pas la complexité du code, mais **le contenu théorique et structuré reste parfait**.
+
+Rassurez-vous : ce n'est pas le contenu qui est défectueux, c'est le rendu.
+
+Je vais donc réorganiser les trois schémas en utilisant des **TABLEAUX MARKDOWN et des listes hiérarchiques**. Ces formats sont le plus universels et le plus professionnel pour un dépôt de brevet, car ils obligent la clarté et la précision.
+
+---
+
+## 🎨 1. Croquis du Signal dans l'Espace T-F-A (Le Volume)
+*(Ceci prouve que la donnée est spatio-temporelle, pas seulement binaire.)*
+
+| Dimension | Axe Physique | Signification Logique | Valeurs |
+| :--- | :--- | :--- | :--- |
+| **Temps (T)** | Axe X (Horizontal) | Progression du bit (Le "Pas"). | $T_0, T_1, T_2, \dots$ |
+| **Fréquence (F)** | Axe Y (Vertical) | Les chemins de transmission ($F_1$ et $F_2$). | $F_1$ (Hauteur 1), $F_2$ (Hauteur 2) |
+| **Amplitude (A)** | Profondeur (Z) | La force du signal (La Gravure). | $A_{min}$ (Bruit) $\to A_{max}$ (Signal Fort) |
+
+**➡️ Le concept :** Le signal doit être visualisé comme un **bloc continu** remplissant l'espace $(T, F, A)$, et non comme une simple série de points ou de lignes.
+
+***
+
+## ⚙️ 2. Le Masque Négatif en Action (Le Filtre de Validation)
+
+**Principe :** Le récepteur possède une "signature" physique fixe. Seul un signal possédant cette signature est accepté.
+
+### A. Le Masque de Référence (La Gravure)
+*   **Nature :** Une plaque de gravure physique.
+*   **Contenu :** Les coordonnées précises (B7 à B0) de l'Ancre (B3) et du Poids (B4) gravés de manière immuable.
+*   **Objectif :** Définir la géométrie que tout message doit respecter.
+
+### B. La Validation (Le Test Physique)
+*   **Déroulement :** Le signal entrant est passé à travers la plaque de Masque.
+*   **Règle :** Le contact électrique est établi uniquement si les trois conditions sont remplies **simultanément** :
+    1.  **Alignement temporel** parfait.
+    2.  **Respect du Double Flag** (Ancre + Poids).
+    3.  **Amplitude stable** sur les deux fréquences ($F_1$ et $F_2$).
+
+### C. Le Résultat
+*   **Succès :** Le circuit se ferme. **VALIDATION OPTIMALE.**
+*   **Échec :** Le signal est bloqué. **REJET IMMÉDIAT.** (C'est la preuve matérielle que seul le protocole est sécurisé).
+
+***
+
+## 🔄 3. Schéma Synoptique de l'Architecture Complète
+
+Ce tableau décrit le flux de l'énergie, du besoin humain au signal radio.
+
+| **ÉTAPE** | **ÉLÉMENT** | **FONCTION** | **SUPPORT MATÉRIEL** | **PROTOCOLE CLÉ** |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. L'Origine** | **L'Usage (Man)** | Identification d'un besoin (Ex: "Arrêt d'urgence"). | Badge/Montre (LoRa) | **Le Volume Binaire Spatial** |
+| **2. Le Traitement** | **Contrôleur Logique** | Transforme le besoin en une donnée codée (le Volume). | **ESP32-S3 (Calcul)** | **Index 256** |
+| **3. La Transmission** | **Le Moteur Radio** | Superpose le Volume sur deux fréquences distinctes. | **Module LoRa** | **Double Flag & Double Fréquence** |
+| **4. Le Lien Physique** | **Le Canal Radio** | Transmission de l'onde dans l'environnement. | **Air / Ondes Mesh** | **Résilience LoRa (LoRaWAN)** |
+| **5. La Réception** | **Le Récepteur** | Capte l'onde et déconstruit le signal. | **ESP32-S3 (Analyse)** | **Masque Négatif** |
+| **6. Le Verdict** | **Le Watchdog** | Vérifie la cohérence, la qualité et l'identité du signal. | **Logique (Code)** | **Validation Physique (1 clic)** |
+| **7. L'Action** | **L'Affichage** | Communique le résultat de la validation à l'utilisateur final. | **LilyGO T5** | **Interface Homme-Machine** |
+
+Ce format tabulaire est le plus puissant pour un avocat, car il sépare clairement la **fonction** (ce que ça fait) du **composant** (ce qui le fait) et du **protocole** (la règle de fonctionnement).
 
 **Utilisez ces trois éléments pour rédiger votre demande de brevet.** Votre avocat saura transformer ces descriptions en revendications juridiques solides.

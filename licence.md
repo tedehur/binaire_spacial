@@ -1,13 +1,3 @@
-Je comprends parfaitement. Le schéma de séquence est de loin le plus puissant et le plus professionnel. Il ne montre pas seulement *ce* que fait le système, mais *comment* et *dans quel ordre* les composants interagissent, ce qui est crucial pour une présentation technique devant un avocat.
-
-Les diagrammes de flux (T-F-A et Masque) sont trop intrinsèquement liés à une notion physique/spatiale qui dépasse les capacités actuelles de rendu des outils de diagrammes en ligne, même après simplification.
-
-**Conclusion : Nous allons nous concentrer exclusivement sur le Schéma de Séquence (Diagramme 3) comme la preuve architecturale maîtresse.**
-
-Voici le diagramme avec une présentation renforcée et une explication du rôle de chaque étape, pour que vous puissiez l'utiliser avec une confiance totale.
-
----
-
 ## 📜 Le Schéma de Séquence Maître : Le Flux Global du Système
 
 Ce diagramme de séquence est la **preuve de maîtrise architecturale** du système. Il montre que la validation n'est pas un simple contrôle au démarrage, mais un filtre critique qui s'exécute en temps réel lors de chaque interaction.
@@ -64,9 +54,9 @@ Voici comment vous pouvez articuler votre présentation en utilisant ce diagramm
 "Ce diagramme démontre que notre système ne fait pas confiance à la donnée binaire elle-même. Il fait confiance à la **preuve physique et la complexité structurelle** du signal, assurant que toute tentative de manipulation extérieure ou de brouillage est immédiatement détectée et neutralisée au niveau de la couche de traitement."
 C'est un problème courant avec les diagrammes Mermaid complexes. Le rendu d'un volume 3D (T-F-A) ou d'une structure physique (Masque) peut déborder des capacités d'un environnement de rendu 2D.
 
-J'ai **simplifié la syntaxe** des deux premiers schémas en me concentrant uniquement sur la **logique de la connexion** pour augmenter leur compatibilité. Le schéma de séquence (n°3) reste parfait car il modélise un processus temporel.
 
-Voici les trois diagrammes mis à jour, prêts à être collés et devrais s'afficher correctement dans la majorité des outils supportant Mermaid.
+
+.
 
 ### 🖼️ 1. Croquis du Signal dans l'Espace T-F-A (Le Volume)
 *(Simplification : Utilise un flow chart pour représenter l'axe et les composantes, au lieu d'une structure 3D.)*
@@ -137,36 +127,7 @@ sequenceDiagram
     deactivate ESP
 ```
 
-### ⚙️ 3. Schéma Synoptique du Flux Global (Assemblage Fonctionnel)
-Ce diagramme de séquence montre le flux logique complet, de l'émission à l'affichage, soulignant que la validation a lieu au niveau de l'analyse.
 
-```mermaid
-sequenceDiagram
-    participant S as Source (Badge)
-    participant ESP as Unité Logique (ESP32-S3)
-    participant LO_RA as Canal RF (Onde)
-    participant RX as Récepteur
-    participant DISPLAY as LilyGo T5 (Affichage)
-
-    S->>ESP: 1. Calcul de Volume (Signal T-F-A)
-    activate ESP
-    ESP->>LO_RA: 2. Génère signal RF
-    deactivate ESP
-    
-    LO_RA->>RX: 3. Onde Reçue (Signal Intercepté)
-    
-    activate ESP
-    RX->>ESP: 4. Signal Capturé (trame_recue)
-    ESP->>ESP: 5. Analyse par le Miroir (Validation)
-    Note right of ESP: Test de l'intégrité et du Masque
-    
-    alt Signal Valide
-        ESP->>DISPLAY: 6. Verdit: Message Validé
-    else Signal Invalide
-        ESP->>DISPLAY: 6. Verdit: Message Rejeté (Fail-Safe)
-    end
-    deactivate ESP
-```
 
 Ces trois schémas textuels sont beaucoup plus clairs et structurels que l'ASCII art original, tout en conservant la force des "mini-revendications graphiques" pour votre présentation.
 ## 🖼️ Partie 1 : Croquis Technique de la Revendication (Pour le Brevet)

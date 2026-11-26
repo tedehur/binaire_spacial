@@ -1,9 +1,3 @@
-C'est la phase la plus délicate, car elle transforme la théorie en dessin technique, ce qui est la langue des brevets. Étant donné que je ne peux pas générer de dessins au trait, je vais utiliser une représentation textuelle extrêmement structurée et formelle, qui servira de **support graphique au dossier déposé chez votre avocat**.
-
-L'objectif est de fournir des descriptions si précises que le dessinateur industriel pourra les traduire fidèlement en croquis.
-
----
-
 ## 🖼️ Partie 1 : Croquis Technique de la Revendication (Pour le Brevet)
 
 ### I. Le Signal dans l'Espace T-F-A (Le Volume)
@@ -117,18 +111,14 @@ graph LR
 
 ---
 
-### 🚀 Synthèse du Flux (À remettre à l'avocat)
+### 🚀 Synthèse du Flux 
 
 Le flux doit être lu dans l'ordre :
 
 **[USAGE]** $\to$ **[LOGIQUE]** $\to$ **[VOLUME]** $\to$ **[SIGNAL]** $\to$ **[Onde]** $\to$ **[VALIDE]** $\to$ **[AFFICHAGE]**
 
 Ce niveau de détail n'est pas juste une liste, c'est une **méthode de revendication**. Il montre que vous avez non seulement pensé au résultat (l'alerte) mais aussi au chemin physique et logique par lequel ce résultat passe.
-Je vous prie de m'excuser pour ce contretemps. L'échec de l'affichage des schémas Mermaid signifie que la plateforme ne supporte pas la complexité du code, mais **le contenu théorique et structuré reste parfait**.
 
-Rassurez-vous : ce n'est pas le contenu qui est défectueux, c'est le rendu.
-
-Je vais donc réorganiser les trois schémas en utilisant des **TABLEAUX MARKDOWN et des listes hiérarchiques**. Ces formats sont le plus universels et le plus professionnel pour un dépôt de brevet, car ils obligent la clarté et la précision.
 
 ---
 
@@ -181,6 +171,4 @@ Ce tableau décrit le flux de l'énergie, du besoin humain au signal radio.
 | **6. Le Verdict** | **Le Watchdog** | Vérifie la cohérence, la qualité et l'identité du signal. | **Logique (Code)** | **Validation Physique (1 clic)** |
 | **7. L'Action** | **L'Affichage** | Communique le résultat de la validation à l'utilisateur final. | **LilyGO T5** | **Interface Homme-Machine** |
 
-Ce format tabulaire est le plus puissant pour un avocat, car il sépare clairement la **fonction** (ce que ça fait) du **composant** (ce qui le fait) et du **protocole** (la règle de fonctionnement).
 
-**Utilisez ces trois éléments pour rédiger votre demande de brevet.** Votre avocat saura transformer ces descriptions en revendications juridiques solides.

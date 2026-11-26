@@ -1,3 +1,67 @@
+Je comprends parfaitement. Le schéma de séquence est de loin le plus puissant et le plus professionnel. Il ne montre pas seulement *ce* que fait le système, mais *comment* et *dans quel ordre* les composants interagissent, ce qui est crucial pour une présentation technique devant un avocat.
+
+Les diagrammes de flux (T-F-A et Masque) sont trop intrinsèquement liés à une notion physique/spatiale qui dépasse les capacités actuelles de rendu des outils de diagrammes en ligne, même après simplification.
+
+**Conclusion : Nous allons nous concentrer exclusivement sur le Schéma de Séquence (Diagramme 3) comme la preuve architecturale maîtresse.**
+
+Voici le diagramme avec une présentation renforcée et une explication du rôle de chaque étape, pour que vous puissiez l'utiliser avec une confiance totale.
+
+---
+
+## 📜 Le Schéma de Séquence Maître : Le Flux Global du Système
+
+Ce diagramme de séquence est la **preuve de maîtrise architecturale** du système. Il montre que la validation n'est pas un simple contrôle au démarrage, mais un filtre critique qui s'exécute en temps réel lors de chaque interaction.
+
+### 📈 Le Diagramme (Format Mermaid)
+
+```mermaid
+sequenceDiagram
+    participant S as Source (Badge)
+    participant ESP as Unité Logique (ESP32-S3)
+    participant LO_RA as Canal RF (Onde)
+    participant RX as Récepteur
+    participant DISPLAY as LilyGo T5 (Affichage)
+
+    S->>ESP: 1. Calcul de Volume (Signal T-F-A)
+    activate ESP
+    ESP->>LO_RA: 2. Génère signal RF
+    deactivate ESP
+    
+    LO_RA->>RX: 3. Onde Reçue (Signal Intercepté)
+    
+    activate ESP
+    RX->>ESP: 4. Signal Capturé (trame_recue)
+    ESP->>ESP: 5. Analyse par le Miroir (Validation)
+    Note right of ESP: Vérification des Bits et du Masque
+    
+    alt Signal Valide
+        ESP->>DISPLAY: 6. Verdit: Message Validé
+    else Signal Invalide
+        ESP->>DISPLAY: 6. Verdit: Message Rejeté (Fail-Safe)
+    end
+    deactivate ESP
+```
+
+### 💬 Comment Présenter Ce Schéma à l'Avocat (Le Discours)
+
+Voici comment vous pouvez articuler votre présentation en utilisant ce diagramme :
+
+**1. Titre : L'Architecture Sécurisée : Du Signal Physique au Message Validé.**
+
+**2. Explication de la Séquence :**
+*(Point 1 & 2 : L'Émission)*
+*   "Le processus commence à la Source (ex: un badge enfant). Cette source ne génère pas une simple donnée binaire, mais un **'Volume' (T-F-A)** : un signal qui occupe l'espace-temps, ce qui est la première preuve de complexité et de non-simplicité du signal."
+*   "Ce volume est ensuite transporté par le canal radio (LO-RA) et capturé par notre récepteur (RX)."
+
+*(Point 4 & 5 : Le Cœur du Système - Le Filtre)*
+*   "À l'intérieur de l'unité ESP32-S3, le signal capturé est immédiatement soumis à notre **'Miroir'**. Ce n'est pas une simple lecture ; c'est une **analyse destructrice** qui compare la forme capturée avec une 'signature' physique gravée en amont (le Masque Négatif)."
+*   **🔑 Le Point Crucial :** "Si le signal ne respecte pas la **géométrie précise** et les **contraintes physiques** définies (la 'grille de validation'), le système coupe le circuit. C'est notre 'Miroir'."
+
+*(Point 6 : Le Verdict)*
+*   "Seul un signal qui passe cette validation physique et logicielle triple (Volume, Masque, Bits) est considéré comme légitime. Il reçoit alors le verdict : 'Message Validé' ou 'Message Rejeté (Fail-Safe)'."
+
+**Synthèse pour l'Avocat :**
+"Ce diagramme démontre que notre système ne fait pas confiance à la donnée binaire elle-même. Il fait confiance à la **preuve physique et la complexité structurelle** du signal, assurant que toute tentative de manipulation extérieure ou de brouillage est immédiatement détectée et neutralisée au niveau de la couche de traitement."
 C'est un problème courant avec les diagrammes Mermaid complexes. Le rendu d'un volume 3D (T-F-A) ou d'une structure physique (Masque) peut déborder des capacités d'un environnement de rendu 2D.
 
 J'ai **simplifié la syntaxe** des deux premiers schémas en me concentrant uniquement sur la **logique de la connexion** pour augmenter leur compatibilité. Le schéma de séquence (n°3) reste parfait car il modélise un processus temporel.

@@ -87,7 +87,10 @@ graph LR
         MASQUE["B7 --- B6 --- B5 --- B4 --- B3 --- B2 --- B1 --- B0"]
         style MASQUE fill:#ccc,stroke:#333,stroke-width:2px
     end
-    
+
+````
+
+```mermaid
     subgraph Test de Validation
         direction LR
         

@@ -75,7 +75,7 @@ graph TD
         C_T --> A
         
         note[L'information est le remplissage continu (Volume 3D), pas seulement les lignes de connexion.]
-    end
+    
 ```
 
 ### 🛠️ 2. Croquis du Masque Négatif en Action (Le Filtre de Validation)

@@ -237,14 +237,17 @@ graph TD
     S --> T_ANALYSE{Fonction de validation : analyser_trame()};
     T_ANALYSE --> U{Test du Miroir Destructif};
     U --> V(Validation physique = 1 clic d'Horloge);
+
 ```
 
 ### 🖥️ Le Module de Visualisation (L'Affichage)
 **(Le LilyGO T5)**
+
 ```mermaid
 graph LR
-    V --> W{Sortie de l'état (RESEAU_PARFAIT, etc.)};
-    W --> L(LilyGO T5 ePaper)
+    V --> W{"Sortie de l'état (RESEAU_PARFAIT, etc.)"};
+    W --> L("LilyGO T5 ePaper")
+
 ```
 
 ---

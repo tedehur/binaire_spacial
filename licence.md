@@ -151,14 +151,14 @@ Ces trois schémas textuels sont beaucoup plus clairs et structurels que l'ASCII
 **Représentation Textuelle Structurée :**
 ```mermaid
 graph TD
-    "subgraph Espace T-F-A ("Volume Spatial")"
+    subgraph "Espace T-F-A ("Volume Spatial")"
         T["TEMPS ->] -->|T1| F1[FRÉQUENCE A"]
         T -->|T2| F2["FRÉQUENCE B"]
         
         subgraph Volume Binaire ("Glyphe")
             F1 -->|Gravure A| A1("Amplitude")
             F2 -->|Gravure B| A2("Amplitude")
-        end
+
         
         % Le signal se superpose en volume
         style A1 fill:#ccf,stroke:#333,stroke-width:2px
@@ -166,6 +166,7 @@ graph TD
         
         Note[Le signal est un volume complet (T x F x A), pas une superposition de simples lignes.]
     end
+
 ```
 
 ### II. Le Masque Négatif en Action (Le Filtre de Validation)

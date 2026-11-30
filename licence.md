@@ -214,10 +214,11 @@ Ce schéma est votre "diagramme d'assemblage" : il montre le flux de données de
 **(Devient l'Émetteur/le Badge)**
 ```mermaid
 graph LR
-    A[Entrée Physique: L'événement (ex: Pause piéton)] --> B{Contrôleur Logique (ESP32-S3)};
-    B --> C[Génération de l'Index (0-255)];
-    C --> D[Conversion en Volume Binaire Spatiale];
-    D --> E(Signal Double Flag - B3/B4)
+    A["Entrée Physique: L'événement (ex: Pause piéton)"] --> B{"Contrôleur Logique (ESP32-S3)"};
+    B --> C["Génération de l'Index (0-255)"];
+    C --> D["Conversion en Volume Binaire Spatiale"];
+    D --> E("Signal Double Flag - B3/B4")
+
 ```
 
 ### ⚡ La Couche de Transmission (Le Canal Physique)

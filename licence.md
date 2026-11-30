@@ -233,10 +233,11 @@ graph LR
 **(Devient le Récepteur fixe/la Voiture)**
 ```mermaid
 graph TD
-    R_RECEIVE --> S{Module LoRa + ESP32-S3};
-    S --> T_ANALYSE{Fonction de validation : analyser_trame()};
-    T_ANALYSE --> U{Test du Miroir Destructif};
-    U --> V(Validation physique = 1 clic d'Horloge);
+    R_RECEIVE --> S{"Module LoRa + ESP32-S3"};
+    S --> T_ANALYSE{"Fonction de validation : analyser_trame()"};
+    T_ANALYSE --> U{"Test du Miroir Destructif"};
+    U --> V("Validation physique = 1 clic d'Horloge");
+
 
 ```
 

@@ -86,18 +86,14 @@ graph LR
     subgraph "Masque Négatif (La Référence Physique)"
         MASQUE["B7 --- B6 --- B5 --- B4 --- B3 --- B2 --- B1 --- B0"]
         style MASQUE fill:#ccc,stroke:#333,stroke-width:2px
-    end
 
-````
-
-```mermaid
  direction LR
     subgraph "Test de Validation"
         InputA[Signal Entrant VALIDE] -->|Correspondance Parfaite| Check(Masque)
         Check --> Success(Validation réussie: 1 clic) 
         InputB[Signal Entrant INVALIDE] -->|Décalage/Interruption| Check
         Check --> Fail(Rejet: Circuit ouvert)
-    end
+ direction LR
 ```
 
 ### ⚙️ 3. Schéma Synoptique du Flux Global (Assemblage Fonctionnel)

@@ -156,12 +156,11 @@ graph TD
         T -->|T2| F2["FRÉQUENCE B"]
         
         subgraph "Volume Binaire (Glyphe)"
-            F1 -->|Gravure A| A1(Amplitude)
-            F2 -->|Gravure B| A2(Amplitude)
-````
+            F1 -->"|Gravure A| A1(Amplitude)"
+            F2 -->"|Gravure B| A2(Amplitude)"
 
-       
-        % Le signal se superpose en volume
+````
+`````        % Le signal se superpose en volume
         style A1 fill:#ccf,stroke:#333,stroke-width:2px
         style A2 fill:#ccf,stroke:#333,stroke-width:2px
         

@@ -151,7 +151,7 @@ Ces trois schémas textuels sont beaucoup plus clairs et structurels que l'ASCII
 **Représentation Textuelle Structurée :**
 ```mermaid
 graph TD
-    subgraph Espace T-F-A ("Volume Spatial")
+    "subgraph Espace T-F-A ("Volume Spatial")"
         T["TEMPS ->] -->|T1| F1[FRÉQUENCE A"]
         T -->|T2| F2["FRÉQUENCE B"]
         

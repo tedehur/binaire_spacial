@@ -224,9 +224,10 @@ graph LR
 ```mermaid
 graph LR
     direction LR
-    T[Signal Traité (Le Volume)] --> R(Module LoRa);
-    R --> W{Onde RF - Le Lien Physique LoRa/Mesh};
-    W --> R_RECEIVE[Signal Reçu];
+    T["Signal Traité (Le Volume)"] --> R("Module LoRa");
+    R --> W{"Onde RF - Le Lien Physique LoRa/Mesh"};
+    W --> R_RECEIVE["Signal Reçu"];
+
 ```
 
 ### ✨ Composant 2 : Le Récepteur (RX) – Le Cerveau du Système

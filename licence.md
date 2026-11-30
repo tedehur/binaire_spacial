@@ -156,8 +156,8 @@ graph TD
         T -->|T2| F2["FRÉQUENCE B"]
         
         subgraph "Volume Binaire (Glyphe)"
-            F1 -->|Gravure A| A1("Amplitude")
-            F2 -->|Gravure B| A2("Amplitude")
+            F1 -->|Gravure A| A1(Amplitude)
+            F2 -->|Gravure B| A2(Amplitude)
 ````
 
        

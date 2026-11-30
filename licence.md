@@ -155,9 +155,9 @@ graph TD
         T["TEMPS ->] -->|T1| F1[FRÉQUENCE A"]
         T -->|T2| F2["FRÉQUENCE B"]
         
-        subgraph "Volume Binaire (Glyphe)"
-            F1 -->"|Gravure A| A1(Amplitude)"
-            F2 -->"|Gravure B| A2(Amplitude)"
+    subgraph "Volume Binaire (Glyphe)"
+            F1 -->|Gravure A| A1(Amplitude)
+            F2 -->|Gravure B| A2(Amplitude)
 
         % Le signal se superpose en volume
         style A1 fill:#ccf,stroke:#333,stroke-width:2px

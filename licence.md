@@ -91,12 +91,10 @@ graph LR
 ````
 
 ```mermaid
-    subgraph Test de Validation
-        direction LR
-        
+ direction LR
+    subgraph "Test de Validation"
         InputA[Signal Entrant VALIDE] -->|Correspondance Parfaite| Check(Masque)
-        Check --> Success(Validation réussie: 1 clic)
-        
+        Check --> Success(Validation réussie: 1 clic) 
         InputB[Signal Entrant INVALIDE] -->|Décalage/Interruption| Check
         Check --> Fail(Rejet: Circuit ouvert)
     end

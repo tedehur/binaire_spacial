@@ -155,7 +155,7 @@ graph TD
         T["TEMPS ->] -->|T1| F1[FRÉQUENCE A"]
         T -->|T2| F2["FRÉQUENCE B"]
         
-        subgraph Volume Binaire ("Glyphe")
+        subgraph "Volume Binaire (Glyphe)"
             F1 -->|Gravure A| A1("Amplitude")
             F2 -->|Gravure B| A2("Amplitude")
 

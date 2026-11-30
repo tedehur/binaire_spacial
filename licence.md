@@ -170,6 +170,7 @@ graph TD
 
 ```
 
+````
 ### II. Le Masque Négatif en Action (Le Filtre de Validation)
 
 **Concept à revendiquer :** Le récepteur agit comme une plaque de gravure (le masque) qui ne permet le passage des signaux qui correspondent **exactement** aux dimensions gravées (le Binaire Spatial).

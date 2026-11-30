@@ -74,7 +74,7 @@ graph TD
         B_T --> A
         C_T --> A
         
-        note[L'information est le remplissage continu (Volume 3D), pas seulement les lignes de connexion.]
+        note["L'information est le remplissage continu (Volume 3D), pas seulement les lignes de connexion."]
     
 ```
 

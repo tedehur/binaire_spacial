@@ -93,10 +93,9 @@ graph LR
         Check --> Success(Validation réussie: 1 clic) 
         InputB[Signal Entrant INVALIDE] -->|Décalage/Interruption| Check
         Check --> Fail(Rejet: Circuit ouvert)
- direction LR
+end
 
 ```
-````
 
 ### ⚙️ 3. Schéma Synoptique du Flux Global (Assemblage Fonctionnel)
 *(Ce schéma de séquence est le plus robuste et ne nécessite pas de correction.)*

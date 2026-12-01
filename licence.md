@@ -93,7 +93,6 @@ graph LR
         Check --> Success(Validation réussie: 1 clic) 
         InputB[Signal Entrant INVALIDE] -->|Décalage/Interruption| Check
         Check --> Fail(Rejet: Circuit ouvert)
-end
 
 ```
 

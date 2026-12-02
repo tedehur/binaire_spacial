@@ -157,11 +157,11 @@ graph TD
             F2 -->|Gravure B| A2(Amplitude)
 
         % Le signal se superpose en volume
-        style A1 "fill:#ccf,stroke:#333,stroke-width:2px"
-        style A2 "fill:#ccf,stroke:#333,stroke-width:2px"
+        style A1 ["fill:#ccf,stroke:#333,stroke-width:2px"]
+        style A2 ["fill:#ccf,stroke:#333,stroke-width:2px"]
   
 
-        Note[Le signal est un volume complet (T x F x A), pas une superposition de simples lignes.]
+        Note["Le signal est un volume complet (T x F x A), pas une superposition de simples lignes."]
       end
 
 ```
